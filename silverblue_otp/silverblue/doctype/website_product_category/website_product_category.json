@@ -1,0 +1,78 @@
+{
+ "actions": [],
+ "autoname": "autoincrement",
+ "creation": "2024-09-19 12:17:17.784730",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "item_group",
+  "item_group_name",
+  "column_break_itai",
+  "product_listing",
+  "section_break_p5ns",
+  "short_item_description",
+  "item_description"
+ ],
+ "fields": [
+  {
+   "fieldname": "item_group",
+   "fieldtype": "Link",
+   "label": "Item Group",
+   "options": "Item Group"
+  },
+  {
+   "fieldname": "column_break_itai",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "section_break_p5ns",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "item_group_name",
+   "fieldtype": "Data",
+   "label": "Item Group Name"
+  },
+  {
+   "fieldname": "short_item_description",
+   "fieldtype": "Small Text",
+   "label": "Short Item Description"
+  },
+  {
+   "fieldname": "item_description",
+   "fieldtype": "Long Text",
+   "label": "Item Description"
+  },
+  {
+   "fieldname": "product_listing",
+   "fieldtype": "Link",
+   "label": "Product Listing",
+   "options": "Product Listing"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2024-09-19 18:16:05.843533",
+ "modified_by": "Administrator",
+ "module": "silverblue",
+ "name": "Website Product Category",
+ "naming_rule": "Autoincrement",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

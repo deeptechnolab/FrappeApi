@@ -1,0 +1,14 @@
+{% set subject = "OTP Verification for Your Delivery" %}
+
+<html>
+<head>
+    <title>{{ subject }}</title>
+</head>
+<body>
+    <h1>Hi {{ customer_name }},</h1>
+    <p>This is an OTP for your recent delivery.</p>
+    <p><strong>Your OTP is: {{ otp }}</strong></p>
+    <p>Please provide this OTP to the delivery person for verification.</p>
+    <p>Thank you</p>
+</body>
+</html>

@@ -1,0 +1,22 @@
+[
+ {
+  "custom_instance_secret_key": null,
+  "docstatus": 0,
+  "doctype": "Instances",
+  "instance": "https://erp.silverbluewater.com",
+  "instance_logo": "/files/SB logo White final.png",
+  "instance_name": "Silver Blue Water",
+  "modified": "2025-01-27 11:44:33.001372",
+  "name": "Silver Blue Water"
+ },
+ {
+  "custom_instance_secret_key": null,
+  "docstatus": 0,
+  "doctype": "Instances",
+  "instance": "https://prarthna.erp.silverbluewater.com",
+  "instance_logo": "/files/WhatsApp Image 2025-01-23 at 6.05.29 PM.jpeg",
+  "instance_name": "Prarthna Sales Agency",
+  "modified": "2025-01-27 11:44:08.444213",
+  "name": "Prarthna Sales Agency"
+ }
+]
